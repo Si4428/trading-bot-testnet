@@ -1,0 +1,6 @@
+2026-07-01 13:05:36 | DEBUG    | trading_bot | Binance Futures Demo Trading client initialized.
+2026-07-01 13:05:36 | INFO     | trading_bot | Placing MARKET order | request={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-01 13:05:37 | INFO     | trading_bot | MARKET order response | orderId=18183767406 status=NEW executedQty=0.0000 avgPrice=N/A
+2026-07-01 13:06:52 | DEBUG    | trading_bot | Binance Futures Demo Trading client initialized.
+2026-07-01 13:06:52 | INFO     | trading_bot | Placing LIMIT order | request={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 60000.0, 'timeInForce': 'GTC'}
+2026-07-01 13:06:53 | INFO     | trading_bot | LIMIT order response | orderId=18183995228 status=NEW executedQty=0.0000 avgPrice=N/A
